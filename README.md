@@ -1,2 +1,2 @@
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nikklaud&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=niklaud&layout=compact)
